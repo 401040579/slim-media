@@ -1,59 +1,288 @@
 <!doctype html>
-<html lang="zh-Hans">
+<html
+  lang="en"
+  data-lang="en"
+  data-title-en="Privacy Policy — Slim (Slim Photo & Slim File)"
+  data-title-zh="隐私政策 — Slim（Slim Photo 与 Slim File）"
+  data-desc-en="Data Not Collected privacy policy for Slim Photo and Slim File: 100% on-device processing via PhotoKit, Apple Vision, Files/UIDocumentPicker, Share Extension, and StoreKit 2."
+  data-desc-zh="Slim Photo 与 Slim File「不收集数据」隐私政策：100% 本机处理，零服务器上传，零第三方分析/追踪与广告 SDK。"
+>
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Privacy Policy - Slim</title>
+    <title>Privacy Policy — Slim (Slim Photo &amp; Slim File)</title>
+    <meta name="description" content="Data Not Collected privacy policy for Slim Photo and Slim File: 100% on-device processing via PhotoKit, Apple Vision, Files/UIDocumentPicker, Share Extension, and StoreKit 2.">
+    <meta name="theme-color" content="#F3EBDD" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#161814" media="(prefers-color-scheme: dark)">
+    <link rel="icon" type="image/png" href="../assets/icon.png">
     <link rel="stylesheet" href="../styles.css">
+    <script src="../lang.js"></script>
   </head>
   <body>
-    <header>
-      <nav class="shell">
+    <header class="site-header">
+      <nav class="shell nav-bar" aria-label="Primary">
         <a class="brand" href="../">
-          <img src="../assets/icon.png" alt="">
+          <img src="../assets/icon.png" alt="Slim" width="36" height="36">
           <span>Slim</span>
+          <span class="brand-sub" data-l="en">Family</span>
+          <span class="brand-sub" data-l="zh" lang="zh-Hans">应用家族</span>
         </a>
-        <div class="nav-links">
-          <a href="../privacy/">隐私政策</a>
-          <a href="../support/">支持</a>
-          <a href="../terms/">条款</a>
+
+        <div class="nav-right">
+          <div class="nav-links">
+            <a href="../">
+              <span data-l="en">Overview</span>
+              <span data-l="zh" lang="zh-Hans">总览</span>
+            </a>
+            <a href="../support/">
+              <span data-l="en">Support</span>
+              <span data-l="zh" lang="zh-Hans">支持</span>
+            </a>
+            <a href="./" aria-current="page">
+              <span data-l="en">Privacy</span>
+              <span data-l="zh" lang="zh-Hans">隐私政策</span>
+            </a>
+            <a href="../terms/">
+              <span data-l="en">Terms</span>
+              <span data-l="zh" lang="zh-Hans">使用条款</span>
+            </a>
+          </div>
+
+          <div class="lang-switch" role="group" aria-label="Language switcher">
+            <button type="button" data-set-lang="en" aria-pressed="true" class="is-active">EN</button>
+            <button type="button" data-set-lang="zh" aria-pressed="false" lang="zh-Hans">中文</button>
+          </div>
         </div>
       </nav>
     </header>
 
-    <main class="shell content">
-      <div class="kicker">Last updated: June 17, 2026</div>
-      <h1>隐私政策</h1>
-      <p class="lead">Slim 的核心原则是：照片和视频在设备本地处理，不上传，不用于追踪。</p>
+    <main class="shell doc-wrap">
+      <header class="doc-header">
+        <div class="doc-meta">
+          <span class="updated-tag">
+            <span data-l="en">Last updated: November 30, 2026</span>
+            <span data-l="zh" lang="zh-Hans">最后更新：2026 年 11 月 30 日</span>
+          </span>
+          <span class="app-badge photo">Slim Photo</span>
+          <span class="app-badge file">Slim File</span>
+        </div>
 
-      <h2>我们访问什么</h2>
-      <p>Slim 需要照片图库读写权限，用于读取你选择压缩的照片和视频，并把压缩后的副本保存回系统相册。</p>
-      <ul>
-        <li>媒体文件：用于生成压缩版本。</li>
-        <li>文件大小和格式信息：用于估算可节省空间和显示压缩结果。</li>
-        <li>创建时间和位置：保存压缩副本时尽量保留原始媒体的元数据。</li>
-      </ul>
+        <h1 data-l="en">Privacy Policy</h1>
+        <h1 data-l="zh" lang="zh-Hans">隐私政策</h1>
 
-      <h2>我们不做什么</h2>
-      <ul>
-        <li>不上传你的照片或视频。</li>
-        <li>不使用第三方广告 SDK。</li>
-        <li>不跨 App 或网站追踪你。</li>
-        <li>不出售个人数据。</li>
-      </ul>
+        <p class="lead" data-l="en">
+          <strong>Data Not Collected.</strong> Every app in the Slim family processes your photos, videos, documents, and archives 100% locally on your device — with zero server uploads, zero analytics SDKs, and zero ad networks.
+        </p>
+        <p class="lead" data-l="zh" lang="zh-Hans">
+          <strong>不收集任何数据（Data Not Collected）。</strong>Slim 家族所有应用均在你的设备本地完成照片、视频、文档与压缩包处理——零服务器上传、零第三方分析追踪 SDK、零广告网络。
+        </p>
+      </header>
 
-      <h2>本地保存的数据</h2>
-      <p>Slim 会在设备本地保存压缩记录、设置偏好和节省空间统计，用于识别哪些媒体已经压缩、哪些原图还待审阅。删除 App 会删除这些本地记录。</p>
+      <section class="summary-callout" aria-label="Privacy summary">
+        <h2>
+          <span data-l="en">App Store Privacy Summary: Data Not Collected</span>
+          <span data-l="zh" lang="zh-Hans">App Store 隐私声明摘要：不收集数据</span>
+        </h2>
+        <p data-l="en">
+          We do not collect, transmit, store on external servers, sell, or share personal information, photos, videos, PDFs, Office documents, or archives from <strong>Slim Photo</strong> or <strong>Slim File</strong>.
+        </p>
+        <p data-l="zh" lang="zh-Hans">
+          我们不会从 <strong>Slim Photo</strong> 或 <strong>Slim File</strong> 收集、传输、在外部服务器存储、出售或共享任何个人信息、照片、视频、PDF、Office 文档或压缩包。
+        </p>
+        <div class="pill-strip">
+          <span class="info-pill">
+            <span data-l="en">Zero Server Uploads</span>
+            <span data-l="zh" lang="zh-Hans">零服务器上传</span>
+          </span>
+          <span class="info-pill">
+            <span data-l="en">Zero Analytics / Tracking SDKs</span>
+            <span data-l="zh" lang="zh-Hans">零分析与追踪 SDK</span>
+          </span>
+          <span class="info-pill">
+            <span data-l="en">Zero Ad Networks</span>
+            <span data-l="zh" lang="zh-Hans">零广告网络</span>
+          </span>
+          <span class="info-pill">
+            <span data-l="en">100% On-Device</span>
+            <span data-l="zh" lang="zh-Hans">100% 本机处理</span>
+          </span>
+        </div>
+      </section>
 
-      <h2>系统权限</h2>
-      <p>你可以随时在 iOS 设置 > 隐私与安全性 > 照片 中修改 Slim 的照片访问权限。限制权限后，Slim 只能处理你允许访问的媒体。</p>
+      <article class="doc-card">
+        <section class="doc-section">
+          <h2>
+            <span data-l="en">1. Scope</span>
+            <span data-l="zh" lang="zh-Hans">一、适用范围</span>
+          </h2>
+          <p data-l="en">
+            This Privacy Policy applies to the <strong>Slim · Local-First Mobile Utility Family</strong> for iOS and iPadOS, including <strong>Slim Photo</strong> and <strong>Slim File</strong> (together, the "Slim Apps").
+          </p>
+          <p data-l="zh" lang="zh-Hans">
+            本隐私政策适用于 iOS 与 iPadOS 平台的 <strong>Slim 本机优先移动工具家族</strong>，涵盖 <strong>Slim Photo</strong> 与 <strong>Slim File</strong>（以下统称“Slim 应用”）。
+          </p>
+        </section>
 
-      <h2>联系我们</h2>
-      <p>隐私问题请通过 <a href="../support/">支持页面</a> 联系。</p>
+        <section class="doc-section">
+          <h2>
+            <span data-l="en">2. Slim Photo — On-Device Photo &amp; Video Processing</span>
+            <span data-l="zh" lang="zh-Hans">二、Slim Photo — 本机照片与视频处理</span>
+          </h2>
+          <p data-l="en">
+            <span class="app-badge photo" style="margin-bottom: 6px;">Slim Photo</span>
+          </p>
+          <p data-l="en">
+            Slim Photo accesses media solely on your device using Apple's native frameworks:
+          </p>
+          <ul data-l="en">
+            <li><strong>Photo Library (<span class="code-chip">PhotoKit</span>):</strong> Used to read photos and videos you choose to compress or losslessly trim, inspect file size and format to estimate space savings, preserve creation date and location metadata on saved compressed copies, and delete originals only after your explicit review and native iOS confirmation.</li>
+            <li><strong>On-Device AI Smart Sort (Apple <span class="code-chip">Vision</span>):</strong> Visual analysis for identifying screenshots, bursts, similar shots, and large media runs entirely locally using Apple's on-device <span class="code-chip">Vision</span> framework. No images, thumbnails, or feature vectors ever leave your device.</li>
+            <li><strong>Purchases (<span class="code-chip">StoreKit 2</span>):</strong> Subscriptions and Lifetime unlocks are handled directly by Apple's App Store and verified locally on-device.</li>
+          </ul>
+
+          <p data-l="zh" lang="zh-Hans">
+            <span class="app-badge photo" style="margin-bottom: 6px;">Slim Photo</span>
+          </p>
+          <p data-l="zh" lang="zh-Hans">
+            Slim Photo 仅通过 Apple 系统原生框架在你的设备本地访问媒体：
+          </p>
+          <ul data-l="zh" lang="zh-Hans">
+            <li><strong>照片图库（<span class="code-chip">PhotoKit</span>）：</strong>用于读取你选择压缩或无损裁剪的照片与视频，读取文件大小和格式信息以估算可节省空间，在保存压缩副本时尽量保留拍摄时间和地理位置元数据，且仅在你审阅并通过 iOS 原生确认弹窗同意后才删除原图。</li>
+            <li><strong>本机 AI 智能整理（Apple <span class="code-chip">Vision</span>）：</strong>用于识别截图、连拍、相似照片和大体积媒体的视觉分析完全通过 Apple 本机 <span class="code-chip">Vision</span> 框架运行，任何图像、缩略图或特征数据都不会离开你的设备。</li>
+            <li><strong>应用内购买（<span class="code-chip">StoreKit 2</span>）：</strong>订阅与买断版购买由 Apple App Store 直接处理，并在本机完成交易校验。</li>
+          </ul>
+        </section>
+
+        <section class="doc-section">
+          <h2>
+            <span data-l="en">3. Slim File — On-Device Document &amp; Archive Processing</span>
+            <span data-l="zh" lang="zh-Hans">三、Slim File — 本机文档与压缩包处理</span>
+          </h2>
+          <p data-l="en">
+            <span class="app-badge file" style="margin-bottom: 6px;">Slim File</span>
+          </p>
+          <p data-l="en">
+            Slim File processes documents strictly within your device's local sandbox:
+          </p>
+          <ul data-l="en">
+            <li><strong>Files &amp; Document Picker (<span class="code-chip">UIDocumentPicker</span>) and Share Extension:</strong> Uses iOS security-scoped file access to read only the specific PDF, Office (<span class="code-chip">.docx</span>, <span class="code-chip">.pptx</span>, <span class="code-chip">.xlsx</span>), or archive files that you explicitly select or share into Slim File.</li>
+            <li><strong>Local Processing Only:</strong> Vector-preserving PDF slimming, Office media optimization, and ZIP archive operations execute completely locally on your device. Temporary working copies are kept inside the local app sandbox and never uploaded to any remote server.</li>
+            <li><strong>Purchases (<span class="code-chip">StoreKit 2</span>):</strong> Subscriptions and Lifetime unlocks are handled directly by Apple's App Store and verified locally on-device.</li>
+          </ul>
+
+          <p data-l="zh" lang="zh-Hans">
+            <span class="app-badge file" style="margin-bottom: 6px;">Slim File</span>
+          </p>
+          <p data-l="zh" lang="zh-Hans">
+            Slim File 严格在设备本地沙盒内处理你的文档：
+          </p>
+          <ul data-l="zh" lang="zh-Hans">
+            <li><strong>系统“文件”选择器（<span class="code-chip">UIDocumentPicker</span>）与共享扩展（Share Extension）：</strong>采用 iOS 安全作用域（security-scoped）文件访问机制，仅读取你主动挑选或通过系统分享菜单传入的 PDF、Office（<span class="code-chip">.docx</span>、<span class="code-chip">.pptx</span>、<span class="code-chip">.xlsx</span>）及压缩包文件。</li>
+            <li><strong>纯本机处理：</strong>矢量保真 PDF 瘦身、Office 文档图片优化及 ZIP 压缩包操作全部在设备本地执行；临时工作文件仅存于本地沙盒内，绝不上传至任何远程服务器。</li>
+            <li><strong>应用内购买（<span class="code-chip">StoreKit 2</span>）：</strong>订阅与买断版购买由 Apple App Store 直接处理，并在本机完成交易校验。</li>
+          </ul>
+        </section>
+
+        <section class="doc-section">
+          <h2>
+            <span data-l="en">4. What We Never Do</span>
+            <span data-l="zh" lang="zh-Hans">四、我们绝不做的事</span>
+          </h2>
+          <ul data-l="en">
+            <li><strong>Zero server uploads:</strong> Your photos, videos, PDFs, Office files, and archives are never sent to our servers or any third-party cloud service.</li>
+            <li><strong>Zero third-party analytics or tracking SDKs:</strong> We do not embed third-party telemetry, behavioral analytics, fingerprinting, or crash-tracking SDKs.</li>
+            <li><strong>Zero advertising networks:</strong> We display no ads, integrate no ad SDKs, and do not track you across apps or websites.</li>
+            <li><strong>Zero account collection or data sales:</strong> No sign-up is required, and we never sell, rent, or broker user data.</li>
+          </ul>
+          <ul data-l="zh" lang="zh-Hans">
+            <li><strong>零服务器上传：</strong>绝不将你的照片、视频、PDF、Office 文档或压缩包发送至我们或任何第三方的服务器。</li>
+            <li><strong>零第三方分析与追踪 SDK：</strong>不嵌入任何第三方埋点统计、行为分析、设备指纹或追踪 SDK。</li>
+            <li><strong>零广告网络：</strong>不展示广告、不接入任何广告 SDK，也不跨 App 或跨网站追踪你。</li>
+            <li><strong>零账号收集与数据出售：</strong>无需注册登录，绝不出售、出租或共享任何用户数据。</li>
+          </ul>
+        </section>
+
+        <section class="doc-section">
+          <h2>
+            <span data-l="en">5. Purchases &amp; Subscriptions (<span class="code-chip">StoreKit 2</span>)</span>
+            <span data-l="zh" lang="zh-Hans">五、购买与订阅（<span class="code-chip">StoreKit 2</span>）</span>
+          </h2>
+          <p data-l="en">
+            All subscriptions and Lifetime unlocks in Slim Photo and Slim File are processed solely by Apple through <span class="code-chip">StoreKit 2</span>. We never see or store your Apple Account credentials, payment cards, or billing address. Entitlement status is verified locally using Apple's cryptographically signed transactions.
+          </p>
+          <p data-l="zh" lang="zh-Hans">
+            Slim Photo 与 Slim File 的所有订阅及永久买断均由 Apple 通过 <span class="code-chip">StoreKit 2</span> 独立完成结算。我们无法获取也绝不存储你的 Apple 账户信息、支付方式或账单地址，权益状态通过 Apple 加密签名交易在设备本地完成验证。
+          </p>
+        </section>
+
+        <section class="doc-section">
+          <h2>
+            <span data-l="en">6. Data Stored Locally on Your Device</span>
+            <span data-l="zh" lang="zh-Hans">六、仅保存在你本机的数据</span>
+          </h2>
+          <p data-l="en">
+            To make the apps useful, Slim Apps store lightweight local state on your device — such as compression history, cumulative space-saved counters, compression presets, and pending review lists. This data never leaves your device and is permanently removed if you delete the app.
+          </p>
+          <p data-l="zh" lang="zh-Hans">
+            为了提供流畅体验，Slim 应用仅在你的设备本地保存轻量状态数据，例如压缩记录、累计节省空间统计、偏好设置与待审阅原图清单。这些数据始终留在你的设备上，卸载应用时会自动一并清除。
+          </p>
+        </section>
+
+        <section class="doc-section">
+          <h2>
+            <span data-l="en">7. Managing Permissions &amp; Children's Privacy</span>
+            <span data-l="zh" lang="zh-Hans">七、系统权限管理与儿童隐私</span>
+          </h2>
+          <p data-l="en">
+            You can change or revoke Slim Photo's photo access at any time in <strong>iOS Settings &gt; Privacy &amp; Security &gt; Photos</strong>. Slim File only accesses files you explicitly pick or share. Because Slim Apps collect no personal data whatsoever, we do not knowingly collect data from children or any other users.
+          </p>
+          <p data-l="zh" lang="zh-Hans">
+            你可以随时前往 <strong>iOS 设置 &gt; 隐私与安全性 &gt; 照片</strong> 调整或撤回 Slim Photo 的相册权限；Slim File 仅在你主动挑选或分享文档时访问对应文件。由于 Slim 应用不收集任何个人数据，因此也不会收集儿童或任何其他用户的个人信息。
+          </p>
+        </section>
+
+        <section class="doc-section">
+          <h2>
+            <span data-l="en">8. Support Emails &amp; Policy Updates</span>
+            <span data-l="zh" lang="zh-Hans">八、支持邮件与政策更新</span>
+          </h2>
+          <p data-l="en">
+            If you voluntarily email us at <a href="mailto:my@aiuos.com">my@aiuos.com</a> for support, we use your email address and message solely to reply to your inquiry and do not share them with third parties for marketing or tracking.
+          </p>
+          <p data-l="en">
+            If we update this Privacy Policy, we will revise the "Last updated" date at the top of this page. For questions, visit our <a href="../support/">Support page</a> or email <a href="mailto:my@aiuos.com">my@aiuos.com</a>.
+          </p>
+          <p data-l="zh" lang="zh-Hans">
+            如果你主动向 <a href="mailto:my@aiuos.com">my@aiuos.com</a> 发送支持邮件，我们仅将你的邮箱与邮件内容用于回复你的咨询，绝不用于营销或向第三方共享。
+          </p>
+          <p data-l="zh" lang="zh-Hans">
+            如本隐私政策发生更新，我们会在本页顶部更新“最后更新”日期。如有疑问，请访问 <a href="../support/">支持页面</a> 或发送邮件至 <a href="mailto:my@aiuos.com">my@aiuos.com</a>。
+          </p>
+        </section>
+      </article>
     </main>
 
-    <footer>
-      <div class="shell">© 2026 Slim</div>
+    <footer class="site-footer">
+      <div class="shell footer-inner">
+        <div>
+          <span data-l="en">© 2026 Slim. Local-first mobile utilities for iPhone &amp; iPad.</span>
+          <span data-l="zh" lang="zh-Hans">© 2026 Slim · 本机优先的 iPhone 与 iPad 移动工具家族。</span>
+        </div>
+        <div class="footer-links">
+          <a href="../">
+            <span data-l="en">Overview</span>
+            <span data-l="zh" lang="zh-Hans">总览</span>
+          </a>
+          <a href="../support/">
+            <span data-l="en">Support</span>
+            <span data-l="zh" lang="zh-Hans">支持</span>
+          </a>
+          <a href="../terms/">
+            <span data-l="en">Terms of Use</span>
+            <span data-l="zh" lang="zh-Hans">使用条款</span>
+          </a>
+        </div>
+      </div>
     </footer>
   </body>
 </html>
