@@ -1,43 +1,246 @@
 <!doctype html>
-<html lang="zh-Hans">
+<html
+  lang="en"
+  data-lang="en"
+  data-title-en="Terms of Use (EULA) — Slim (Slim Photo & Slim File)"
+  data-title-zh="使用条款（EULA）— Slim（Slim Photo 与 Slim File）"
+  data-desc-en="App Store compliant Terms of Use (EULA) for Slim Photo and Slim File, covering auto-renewable subscriptions (Annual with 7-day free trial, Weekly, legacy Monthly), Lifetime unlock, and user review responsibilities."
+  data-desc-zh="Slim Photo 与 Slim File 使用条款（最终用户许可协议）：涵盖自动续订订阅（年付含 7 天免费试用、周付、旧版月付）、永久买断及删除原文件前的审阅责任。"
+>
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Terms - Slim</title>
+    <title>Terms of Use (EULA) — Slim (Slim Photo &amp; Slim File)</title>
+    <meta name="description" content="App Store compliant Terms of Use (EULA) for Slim Photo and Slim File, covering auto-renewable subscriptions (Annual with 7-day free trial, Weekly, legacy Monthly), Lifetime unlock, and user review responsibilities.">
+    <meta name="theme-color" content="#F3EBDD" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#161814" media="(prefers-color-scheme: dark)">
+    <link rel="icon" type="image/png" href="../assets/icon.png">
     <link rel="stylesheet" href="../styles.css">
+    <script src="../lang.js"></script>
   </head>
   <body>
-    <header>
-      <nav class="shell">
+    <header class="site-header">
+      <nav class="shell nav-bar" aria-label="Primary">
         <a class="brand" href="../">
-          <img src="../assets/icon.png" alt="">
+          <img src="../assets/icon.png" alt="Slim" width="36" height="36">
           <span>Slim</span>
+          <span class="brand-sub" data-l="en">Family</span>
+          <span class="brand-sub" data-l="zh" lang="zh-Hans">应用家族</span>
         </a>
-        <div class="nav-links">
-          <a href="../privacy/">隐私政策</a>
-          <a href="../support/">支持</a>
-          <a href="../terms/">条款</a>
+
+        <div class="nav-right">
+          <div class="nav-links">
+            <a href="../">
+              <span data-l="en">Overview</span>
+              <span data-l="zh" lang="zh-Hans">总览</span>
+            </a>
+            <a href="../support/">
+              <span data-l="en">Support</span>
+              <span data-l="zh" lang="zh-Hans">支持</span>
+            </a>
+            <a href="../privacy/">
+              <span data-l="en">Privacy</span>
+              <span data-l="zh" lang="zh-Hans">隐私政策</span>
+            </a>
+            <a href="./" aria-current="page">
+              <span data-l="en">Terms</span>
+              <span data-l="zh" lang="zh-Hans">使用条款</span>
+            </a>
+          </div>
+
+          <div class="lang-switch" role="group" aria-label="Language switcher">
+            <button type="button" data-set-lang="en" aria-pressed="true" class="is-active">EN</button>
+            <button type="button" data-set-lang="zh" aria-pressed="false" lang="zh-Hans">中文</button>
+          </div>
         </div>
       </nav>
     </header>
 
-    <main class="shell content">
-      <div class="kicker">Terms</div>
-      <h1>服务条款</h1>
-      <p class="lead">Slim 是本地媒体压缩工具。使用 App 前，请确认你已经备份重要照片和视频。</p>
+    <main class="shell doc-wrap">
+      <header class="doc-header">
+        <div class="doc-meta">
+          <span class="updated-tag">
+            <span data-l="en">Last updated: November 30, 2026</span>
+            <span data-l="zh" lang="zh-Hans">最后更新：2026 年 11 月 30 日</span>
+          </span>
+          <span class="app-badge photo">Slim Photo</span>
+          <span class="app-badge file">Slim File</span>
+        </div>
 
-      <h2>使用责任</h2>
-      <p>你负责确认压缩结果符合预期，再删除原图。删除操作由系统相册执行，并会显示 iOS 原生确认。</p>
+        <h1 data-l="en">Terms of Use (EULA)</h1>
+        <h1 data-l="zh" lang="zh-Hans">使用条款（最终用户许可协议）</h1>
 
-      <h2>数据处理</h2>
-      <p>Slim 不提供云端备份服务。压缩、副本保存和删除都依赖设备本地和系统照片图库。</p>
+        <p class="lead" data-l="en">
+          By downloading or using <strong>Slim Photo</strong> or <strong>Slim File</strong>, you agree to these Terms of Use alongside Apple's Standard Licensed Application End User License Agreement.
+        </p>
+        <p class="lead" data-l="zh" lang="zh-Hans">
+          下载或使用 <strong>Slim Photo</strong> 或 <strong>Slim File</strong> 即表示你同意本使用条款及 Apple 标准许可应用程序最终用户许可协议。
+        </p>
+      </header>
 
-      <h2>付费功能</h2>
-      <p>当前版本不包含订阅或应用内购买。如果未来增加付费功能，本页会同步更新。</p>
+      <section class="summary-callout warm" aria-label="Key terms summary">
+        <h2>
+          <span data-l="en">Key Subscription &amp; Safety Highlights</span>
+          <span data-l="zh" lang="zh-Hans">订阅与使用安全要点</span>
+        </h2>
+        <p data-l="en">
+          Pro plans are available as auto-renewable subscriptions (<strong>Annual with 7-day free trial</strong>, <strong>Weekly</strong>, and legacy <strong>Monthly</strong>) or a <strong>Lifetime one-time non-consumable unlock</strong>. Manage or cancel subscriptions anytime in <strong>iOS Settings &gt; Apple Account &gt; Subscriptions</strong>. Always review compressed outputs before deleting originals.
+        </p>
+        <p data-l="zh" lang="zh-Hans">
+          Pro 权益提供自动续订订阅（<strong>含 7 天免费试用的年付方案</strong>、<strong>周付方案</strong>以及面向既有用户的旧版<strong>月付方案</strong>）及<strong>永久买断（一次性非消耗型内购）</strong>。你可随时在 <strong>iOS 设置 &gt; Apple 账户 &gt; 订阅</strong>中管理或取消订阅。删除原文件前请务必先核对压缩结果。
+        </p>
+      </section>
+
+      <article class="doc-card">
+        <section class="doc-section">
+          <h2>
+            <span data-l="en">1. Scope &amp; License</span>
+            <span data-l="zh" lang="zh-Hans">一、适用范围与软件许可</span>
+          </h2>
+          <p data-l="en">
+            These Terms of Use ("Terms") govern your access to and use of <strong>Slim Photo</strong> and <strong>Slim File</strong> (together, the "Slim Apps") distributed through the Apple App Store. We grant you a limited, non-exclusive, non-transferable, revocable license to use the Slim Apps on Apple-branded devices that you own or control, solely as permitted by the App Store Usage Rules and these Terms.
+          </p>
+          <p data-l="en">
+            These Terms are between you and Slim, not Apple Inc. ("Apple"). Apple has no obligation to furnish maintenance or support services with respect to the Slim Apps.
+          </p>
+          <p data-l="zh" lang="zh-Hans">
+            本使用条款（以下简称“本条款”）规范你通过 Apple App Store 获取并使用 <strong>Slim Photo</strong> 与 <strong>Slim File</strong>（以下统称“Slim 应用”）的行为。我们授予你一项有限的、非独占的、不可转让且可撤销的许可，允许你在你拥有或控制的 Apple 品牌设备上，依据 App Store 使用规则及本条款使用 Slim 应用。
+          </p>
+          <p data-l="zh" lang="zh-Hans">
+            本条款由你与 Slim 订立，而非与 Apple Inc.（“Apple”）订立。Apple 对 Slim 应用不承担任何维护或技术支持义务。
+          </p>
+        </section>
+
+        <section class="doc-section">
+          <h2>
+            <span data-l="en">2. Subscriptions &amp; Lifetime In-App Purchases</span>
+            <span data-l="zh" lang="zh-Hans">二、自动续订订阅与永久买断内购</span>
+          </h2>
+          <p data-l="en">
+            Slim Photo and Slim File offer optional Pro features through Apple App Store in-app purchases (<span class="code-chip">StoreKit 2</span>):
+          </p>
+          <ul data-l="en">
+            <li><strong>Auto-Renewable Subscription Plans:</strong> Available as an <strong>Annual</strong> subscription (which may include a <strong>7-day free trial</strong> for eligible new subscribers), a <strong>Weekly</strong> subscription, and a legacy <strong>Monthly</strong> plan for existing subscribers. Current prices are always displayed clearly in your local currency on the App Store and in-app purchase sheet prior to confirmation.</li>
+            <li><strong>Lifetime Unlock (One-Time Non-Consumable Purchase):</strong> A single one-time payment that permanently unlocks Pro features for the respective app without recurring renewal charges.</li>
+            <li><strong>Payment &amp; Billing:</strong> Payment will be charged to your Apple Account upon confirmation of purchase, or at the conclusion of any applicable 7-day free trial period if not canceled beforehand.</li>
+            <li><strong>Automatic Renewal:</strong> Auto-renewable subscriptions automatically renew at the end of each billing cycle unless auto-renew is turned off at least <strong>24 hours before the end of the current period</strong>. Your Apple Account will be charged for renewal within <strong>24 hours prior to the end of the current period</strong> at the applicable plan price.</li>
+            <li><strong>Free Trial Terms:</strong> Any unused portion of a 7-day free trial period, if offered, will be forfeited when you purchase a subscription or Lifetime unlock, where applicable.</li>
+            <li><strong>Managing &amp; Canceling Subscriptions:</strong> You can manage your subscription and turn off auto-renewal at any time after purchase by going to <strong>iOS Settings &gt; Apple Account &gt; Subscriptions</strong>. Simply deleting the app from your device does not cancel an active subscription.</li>
+            <li><strong>Restoring Purchases &amp; Refunds:</strong> You may restore active subscriptions or Lifetime purchases across devices signed into the same Apple Account using <strong>Restore Purchases</strong> inside the app. All billing, cancellations, and refund requests are processed exclusively by Apple under App Store policies.</li>
+          </ul>
+
+          <p data-l="zh" lang="zh-Hans">
+            Slim Photo 与 Slim File 通过 Apple App Store 应用内购买（<span class="code-chip">StoreKit 2</span>）提供可选的 Pro 付费功能：
+          </p>
+          <ul data-l="zh" lang="zh-Hans">
+            <li><strong>自动续订订阅方案：</strong>包括<strong>年付订阅</strong>（符合条件的新订阅用户可享 <strong>7 天免费试用</strong>）、<strong>周付订阅</strong>，以及面向既有订阅用户的旧版<strong>月付方案</strong>。具体价格会在你确认购买前，于 App Store 与应用内购买页面按当地币种清晰展示。</li>
+            <li><strong>永久买断（一次性非消耗型内购）：</strong>一次性付费即可永久解锁对应应用的 Pro 功能，无后续周期扣费。</li>
+            <li><strong>付款与扣费：</strong>确认购买后将通过你的 Apple 账户扣款；如包含 7 天免费试用且未在试用结束前取消，费用将在试用期结束时收取。</li>
+            <li><strong>自动续费规则：</strong>除非你在当前订阅周期结束前至少 <strong>24 小时</strong>关闭自动续订，否则订阅将自动续期；Apple 账户将在<strong>当前周期结束前 24 小时内</strong>按相应方案价格扣除续费金额。</li>
+            <li><strong>免费试用说明：</strong>如提供 7 天免费试用，当你在试用期内购买订阅或永久买断时，未使用的试用时长将在适用范围内自动失效。</li>
+            <li><strong>管理与取消订阅：</strong>购买后，你可以随时前往 <strong>iOS 设置 &gt; Apple 账户 &gt; 订阅</strong>管理方案或关闭自动续订。仅卸载应用不会自动取消有效订阅。</li>
+            <li><strong>恢复购买与退款：</strong>在登录同一 Apple 账户的设备上，可通过应用内的<strong>恢复购买</strong>同步有效订阅或永久买断权益。所有账单结算、取消与退款申请均由 Apple 依据 App Store 政策统一处理。</li>
+          </ul>
+        </section>
+
+        <section class="doc-section">
+          <h2>
+            <span data-l="en">3. Local Processing &amp; Review Before Delete Responsibility</span>
+            <span data-l="zh" lang="zh-Hans">三、本机处理与“先审阅再删除”责任</span>
+          </h2>
+          <p data-l="en">
+            The Slim Apps operate locally on your device and do <strong>not</strong> provide cloud storage or backup services.
+          </p>
+          <ul data-l="en">
+            <li><strong>Backups First:</strong> Before compressing or removing important photos, videos, PDFs, Office documents, or archives, you are responsible for maintaining independent backups (such as iCloud Photos, iCloud Drive, or local archives).</li>
+            <li><strong>Review Compressed Files Before Deleting Originals:</strong> You are solely responsible for inspecting compressed outputs — including image/video clarity, metadata, PDF layout, document formatting, and archive contents — before confirming deletion of original files.</li>
+            <li><strong>System Deletion Confirmation:</strong> In Slim Photo, deleting originals requires your explicit confirmation and triggers Apple's native iOS deletion prompt; deleted items move to Apple Photos' <strong>Recently Deleted</strong> album (typically recoverable for 30 days) until you permanently empty it or it expires. In Slim File, always verify exported slimmed documents before removing source files from Files or other apps.</li>
+          </ul>
+
+          <p data-l="zh" lang="zh-Hans">
+            Slim 应用在你的设备本地运行，<strong>不提供</strong>任何云端存储或备份服务。
+          </p>
+          <ul data-l="zh" lang="zh-Hans">
+            <li><strong>提前做好备份：</strong>在压缩或清理重要照片、视频、PDF、Office 文档或压缩包前，你有责任自行保留独立备份（如 iCloud 照片、iCloud 云盘或本地备份）。</li>
+            <li><strong>删除原文件前务必核对结果：</strong>你有责任在确认删除原图或原文档前，检查压缩副本的画质、元数据、PDF 排版、Office 文档内容及压缩包完整性是否符合预期。</li>
+            <li><strong>系统删除确认机制：</strong>在 Slim Photo 中，删除原图必须经你主动确认并触发 iOS 原生删除弹窗，删除后的原图会进入系统“最近删除”相册（通常 30 天内可恢复），直至过期或你手动永久清空。在 Slim File 中，请在确认导出的瘦身文件无误后再移除原始文档。</li>
+          </ul>
+        </section>
+
+        <section class="doc-section">
+          <h2>
+            <span data-l="en">4. Ownership &amp; Acceptable Use</span>
+            <span data-l="zh" lang="zh-Hans">四、内容所有权与合规使用</span>
+          </h2>
+          <p data-l="en">
+            You retain 100% ownership and all rights to every photo, video, document, and archive you process using the Slim Apps. You agree not to reverse engineer, decompile, redistribute, or attempt to bypass App Store licensing or subscription checks in the Slim Apps, except where expressly permitted by applicable law.
+          </p>
+          <p data-l="zh" lang="zh-Hans">
+            你对你通过 Slim 应用处理的所有照片、视频、文档与压缩包保留 100% 的所有权及全部权利。除适用法律明确允许的情形外，你同意不对 Slim 应用进行逆向工程、反编译、重新分发，或尝试绕过 App Store 许可与订阅校验机制。
+          </p>
+        </section>
+
+        <section class="doc-section">
+          <h2>
+            <span data-l="en">5. Disclaimers &amp; Limitation of Liability</span>
+            <span data-l="zh" lang="zh-Hans">五、免责声明与责任限制</span>
+          </h2>
+          <p data-l="en">
+            To the maximum extent permitted by applicable law, the Slim Apps are provided "AS IS" and "AS AVAILABLE," without warranties of any kind, whether express or implied, including implied warranties of merchantability, fitness for a particular purpose, or non-infringement.
+          </p>
+          <p data-l="en">
+            To the maximum extent permitted by law, Slim shall not be liable for any indirect, incidental, special, consequential, or punitive damages, or for any loss of data or files resulting from user-confirmed deletion, lack of backups, or device/storage failure. Nothing in these Terms excludes or limits liability that cannot legally be excluded under mandatory consumer protection laws in your jurisdiction.
+          </p>
+          <p data-l="zh" lang="zh-Hans">
+            在适用法律允许的最大范围内，Slim 应用按“现状”及“可用”基础提供，不附带任何明示或默示担保（包括但不限于适销性、特定用途适用性或不侵权的默示担保）。
+          </p>
+          <p data-l="zh" lang="zh-Hans">
+            在法律允许的最大范围内，对于因用户确认删除原文件、未提前备份或设备/存储故障导致的任何间接、附带、特殊或后果性损害及数据损失，Slim 不承担赔偿责任。本条款不排除或限制你所在司法辖区强制性消费者保护法律规定不可免除的责任。
+          </p>
+        </section>
+
+        <section class="doc-section">
+          <h2>
+            <span data-l="en">6. Privacy, Changes &amp; Contact</span>
+            <span data-l="zh" lang="zh-Hans">六、隐私政策、条款更新与联系方式</span>
+          </h2>
+          <p data-l="en">
+            Our handling of device permissions and local-only processing is detailed in our <a href="../privacy/">Privacy Policy</a>. We may update these Terms from time to time to reflect app updates or legal requirements; updated Terms take effect when posted on this page with a revised "Last updated" date.
+          </p>
+          <p data-l="en">
+            For questions regarding these Terms or your subscription, please visit our <a href="../support/">Support page</a> or contact <a href="mailto:my@aiuos.com">my@aiuos.com</a>.
+          </p>
+          <p data-l="zh" lang="zh-Hans">
+            关于设备权限与纯本机处理的详细说明，请参阅我们的 <a href="../privacy/">隐私政策</a>。我们可能随应用迭代或法规要求不时更新本条款，更新后的条款在本页发布并更新“最后更新”日期后生效。
+          </p>
+          <p data-l="zh" lang="zh-Hans">
+            如对本条款或订阅事宜有任何疑问，请访问 <a href="../support/">支持页面</a> 或发送邮件至 <a href="mailto:my@aiuos.com">my@aiuos.com</a>。
+          </p>
+        </section>
+      </article>
     </main>
 
-    <footer>
-      <div class="shell">© 2026 Slim</div>
+    <footer class="site-footer">
+      <div class="shell footer-inner">
+        <div>
+          <span data-l="en">© 2026 Slim. Local-first mobile utilities for iPhone &amp; iPad.</span>
+          <span data-l="zh" lang="zh-Hans">© 2026 Slim · 本机优先的 iPhone 与 iPad 移动工具家族。</span>
+        </div>
+        <div class="footer-links">
+          <a href="../">
+            <span data-l="en">Overview</span>
+            <span data-l="zh" lang="zh-Hans">总览</span>
+          </a>
+          <a href="../support/">
+            <span data-l="en">Support</span>
+            <span data-l="zh" lang="zh-Hans">支持</span>
+          </a>
+          <a href="../privacy/">
+            <span data-l="en">Privacy Policy</span>
+            <span data-l="zh" lang="zh-Hans">隐私政策</span>
+          </a>
+        </div>
+      </div>
     </footer>
   </body>
 </html>
