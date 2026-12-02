@@ -4,10 +4,10 @@ Static bilingual (`en` + `zh-Hans`) support, privacy policy, and terms of use si
 
 ## Production URLs
 
-- Overview: `https://401040579.github.io/slim-media/`
-- Support & FAQ: `https://401040579.github.io/slim-media/support/`
-- Privacy Policy: `https://401040579.github.io/slim-media/privacy/`
-- Terms of Use (EULA): `https://401040579.github.io/slim-media/terms/`
+- Overview: `https://slimkitapp.com/`
+- Support & FAQ: `https://slimkitapp.com/support/`
+- Privacy Policy: `https://slimkitapp.com/privacy/`
+- Terms of Use (EULA): `https://slimkitapp.com/terms/`
 
 ## Language Selection
 
@@ -15,4 +15,4 @@ Static bilingual (`en` + `zh-Hans`) support, privacy policy, and terms of use si
 - Supports explicit query overrides (`?lang=en` / `?lang=zh`) and an instant **EN / 中文** toggle on every page.
 - Zero external assets, zero analytics/tracking scripts.
 
-Support email: `my@aiuos.com`.
+Support email: `support@slimkitapp.com`.
