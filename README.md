@@ -1,6 +1,6 @@
 # Slim Website
 
-Static bilingual (`en` + `zh-Hans`) support, privacy policy, and terms of use site for the **Slim · Local-First Mobile Utility Family** (`Slim Photo` & `Slim File`), hosted on Cloudflare Workers Static Assets (`slimkitapp.com`) for App Store Connect and in-app paywall links (with GitHub Pages preserved for legacy links).
+Static bilingual (English and Simplified Chinese) product, support, privacy, and terms site for **Slim Photo and Slim File**, served by Cloudflare Workers Static Assets on `slimkitapp.com`.
 
 ## Production URLs
 
